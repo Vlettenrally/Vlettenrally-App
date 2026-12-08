@@ -143,17 +143,17 @@
         <dependency>
             <groupId>com.google.auth</groupId>
             <artifactId>google-auth-library-oauth2-http</artifactId>
-            <version>1.58.0</version>
+            <version>1.59.0</version>
         </dependency>
         <dependency>
             <groupId>com.googlecode.libphonenumber</groupId>
             <artifactId>libphonenumber</artifactId>
-            <version>9.0.43</version>
+            <version>9.0.45</version>
         </dependency>
         <dependency>
             <groupId>com.twilio.sdk</groupId>
             <artifactId>twilio</artifactId>
-            <version>13.2.0</version>
+            <version>13.3.0</version>
         </dependency>
         <dependency>
             <groupId>org.brotli</groupId>
@@ -168,7 +168,7 @@
         <dependency>
             <groupId>org.hibernate.orm</groupId>
             <artifactId>hibernate-spatial</artifactId>
-            <version>7.4.16.Final</version>
+            <version>7.4.17.Final</version>
         </dependency>
         <!-- PostGIS JDBC driver -->
         <dependency>
