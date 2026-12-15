@@ -22,7 +22,7 @@
         <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
         <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
         <skipITs>true</skipITs>
-        <surefire-plugin.version>3.6.1</surefire-plugin.version>
+        <surefire-plugin.version>3.7.0</surefire-plugin.version>
         <!-- Bundle libphonenumber metadata for phone number validation in native image -->
         <quarkus.native.include-resources>com/google/i18n/phonenumbers/data/**</quarkus.native.include-resources>
     </properties>
@@ -143,17 +143,17 @@
         <dependency>
             <groupId>com.google.auth</groupId>
             <artifactId>google-auth-library-oauth2-http</artifactId>
-            <version>1.58.0</version>
+            <version>1.60.0</version>
         </dependency>
         <dependency>
             <groupId>com.googlecode.libphonenumber</groupId>
             <artifactId>libphonenumber</artifactId>
-            <version>9.0.43</version>
+            <version>9.0.45</version>
         </dependency>
         <dependency>
             <groupId>com.twilio.sdk</groupId>
             <artifactId>twilio</artifactId>
-            <version>13.2.0</version>
+            <version>13.3.0</version>
         </dependency>
         <dependency>
             <groupId>org.brotli</groupId>
@@ -168,7 +168,7 @@
         <dependency>
             <groupId>org.hibernate.orm</groupId>
             <artifactId>hibernate-spatial</artifactId>
-            <version>7.4.16.Final</version>
+            <version>7.4.18.Final</version>
         </dependency>
         <!-- PostGIS JDBC driver -->
         <dependency>
